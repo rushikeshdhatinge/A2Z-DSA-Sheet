@@ -1,0 +1,1822 @@
+{
+  "001": {
+    "input": "First line: integer N.\nSecond line: single word string S.",
+    "output": "Print N and S separated by a space."
+  },
+  "002": {
+    "input": "Single line: a Java primitive type name (byte, short, int, long, float, double, char, or boolean).",
+    "output": "Print its size in bytes (1 for boolean), or Invalid if unrecognized."
+  },
+  "003": {
+    "input": "Single line: integer marks (0 to 100).",
+    "output": "Print the grade using if-else: A (>=90), B (>=75), C (>=60), D (>=40), or F (<40)."
+  },
+  "004": {
+    "input": "Single line: integer D (1 to 7).",
+    "output": "Using switch, print the day name (Monday for 1 through Sunday for 7), or Invalid otherwise."
+  },
+  "005": {
+    "input": "First line: integer N followed by N space-separated integers.\nSecond line: a single word string S.",
+    "output": "First line: print the sum of the array.\nSecond line: print S's length and reversed string separated by a space."
+  },
+  "006": {
+    "input": "Single line: two space-separated integers N and K.",
+    "output": "Using a for loop, print the first K multiples of N (N*1 through N*K), space-separated."
+  },
+  "007": {
+    "input": "Single line: non-negative integer N.",
+    "output": "Using a while loop, print the sum of all digits of N."
+  },
+  "008": {
+    "input": "First line: two space-separated integers A and B.\nSecond line: integer N followed by N space-separated integers.",
+    "output": "Pass A, B to a swap method (pass-by-value) and the array to a doubleElements method; print A B then the modified array."
+  },
+  "009": {
+    "input": "Single line: two space-separated integers N and M.",
+    "output": "Print the total inner iterations for nested loops i in [0, N-1] and j in [i, M-1] in O(1) time."
+  },
+  "010": {
+    "input": "Single line: positive integer N.",
+    "output": "Print an N-row right-angled star triangle (row i has i asterisks '*')."
+  },
+  "011": {
+    "input": "First line: integer N.\nSecond line: N space-separated integers.",
+    "output": "First line: print the elements sorted using ArrayList + Collections.sort.\nSecond line: print the count of unique elements using HashSet."
+  },
+  "012": {
+    "input": "First line: integer N.\nSecond line: N space-separated integers.",
+    "output": "Use a TreeMap to count frequencies and print each key:count pair in ascending key order, one per line."
+  },
+  "013": {
+    "input": "Single line: integer N.",
+    "output": "Print the total number of digits in N."
+  },
+  "014": {
+    "input": "Single line: integer N.",
+    "output": "Print the integer formed by reversing the digits of N (preserving sign, omitting leading zeros)."
+  },
+  "015": {
+    "input": "Single line: integer N.",
+    "output": "Print true if N is a palindrome number, otherwise false."
+  },
+  "016": {
+    "input": "Single line: two space-separated positive integers A and B.",
+    "output": "Print the GCD (HCF) of A and B."
+  },
+  "017": {
+    "input": "Single line: non-negative integer N.",
+    "output": "Print true if N is an Armstrong number, otherwise false."
+  },
+  "018": {
+    "input": "Single line: positive integer N.",
+    "output": "Print all divisors of N in ascending order, space-separated."
+  },
+  "019": {
+    "input": "Single line: integer N.",
+    "output": "Print true if N is a prime number, otherwise false."
+  },
+  "020": {
+    "input": "First line: non-negative integer N.\nSecond line: string S.",
+    "output": "Print S exactly N times, each on a new line, using recursion."
+  },
+  "021": {
+    "input": "First line: non-negative integer N.\nSecond line: string Name.",
+    "output": "Print Name exactly N times, each on a new line, using recursion."
+  },
+  "022": {
+    "input": "Single line: positive integer N.",
+    "output": "Print integers from 1 to N space-separated using recursion."
+  },
+  "023": {
+    "input": "Single line: positive integer N.",
+    "output": "Print integers from N down to 1 space-separated using recursion."
+  },
+  "024": {
+    "input": "Single line: non-negative integer N.",
+    "output": "Print the sum of the first N natural numbers using recursion."
+  },
+  "025": {
+    "input": "Single line: non-negative integer N.",
+    "output": "Print N! (factorial of N) as a long."
+  },
+  "026": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the reversed array as N space-separated integers."
+  },
+  "027": {
+    "input": "Single line: string S (no spaces).",
+    "output": "Print true if S is a palindrome, otherwise false."
+  },
+  "028": {
+    "input": "Single line: non-negative integer N.",
+    "output": "Print the N-th Fibonacci number (F(0) = 0, F(1) = 1)."
+  },
+  "029": {
+    "input": "First line: integer N followed by N space-separated integers.\nSecond line: integer Q followed by Q space-separated query integers.",
+    "output": "Precompute frequencies in a HashMap and print the frequency of each query integer, space-separated."
+  },
+  "030": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print each distinct element and its frequency (element frequency) in ascending element order, one per line."
+  },
+  "031": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the highest-frequency element and lowest-frequency element separated by a space (break ties by smallest value)."
+  },
+  "032": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the array sorted in ascending order using Selection Sort, space-separated."
+  },
+  "033": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the array sorted in ascending order using Bubble Sort, space-separated."
+  },
+  "034": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the array sorted in ascending order using Insertion Sort, space-separated."
+  },
+  "035": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the array sorted in ascending order using Merge Sort, space-separated."
+  },
+  "036": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the array sorted in ascending order using Recursive Bubble Sort, space-separated."
+  },
+  "037": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the array sorted in ascending order using Recursive Insertion Sort, space-separated."
+  },
+  "038": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the array sorted in ascending order using Quick Sort, space-separated."
+  },
+  "039": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the largest element in the array."
+  },
+  "040": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the second largest distinct element in the array, or -1 if it does not exist."
+  },
+  "041": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print true if the array is sorted in non-decreasing order, otherwise false."
+  },
+  "042": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers in non-decreasing order.",
+    "output": "First line: print the unique count k.\nSecond line: print the first k unique elements space-separated."
+  },
+  "043": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the array after left-rotating by 1 position, space-separated."
+  },
+  "044": {
+    "input": "First line: two space-separated integers N and D.\nSecond line: N space-separated integers.",
+    "output": "Print the array after left-rotating by D positions, space-separated."
+  },
+  "045": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the array with all zeros moved to the end while preserving non-zero order, space-separated."
+  },
+  "046": {
+    "input": "First line: two space-separated integers N and K.\nSecond line: N space-separated integers.",
+    "output": "Print the 0-based index of the first occurrence of K, or -1 if not found."
+  },
+  "047": {
+    "input": "First line: two space-separated integers N and M.\nSecond line: N sorted integers. Third line: M sorted integers.",
+    "output": "Print the sorted union of distinct elements from both arrays, space-separated."
+  },
+  "048": {
+    "input": "First line: integer N.\nSecond line: N space-separated distinct integers from the range [0, N].",
+    "output": "Print the single missing number in the range [0, N]."
+  },
+  "049": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated binary integers (0 or 1).",
+    "output": "Print the maximum number of consecutive 1s in the array."
+  },
+  "050": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers where one appears once and others appear twice.",
+    "output": "Print the single element that appears only once."
+  },
+  "051": {
+    "input": "First line: two space-separated integers N and K.\nSecond line: N space-separated positive integers.",
+    "output": "Print the length of the longest subarray with sum equal to K (0 if none)."
+  },
+  "052": {
+    "input": "First line: two space-separated integers N and K.\nSecond line: N space-separated integers (positive, zero, or negative).",
+    "output": "Print the length of the longest subarray with sum equal to K (0 if none)."
+  },
+  "053": {
+    "input": "First line: two space-separated integers N and target.\nSecond line: N space-separated integers.",
+    "output": "Print the 0-based indices i j of two elements summing to target, or -1 -1 if none."
+  },
+  "054": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers (0, 1, or 2).",
+    "output": "Print the sorted array as N space-separated integers."
+  },
+  "055": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the element appearing strictly more than N/2 times, or -1 if none exists."
+  },
+  "056": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the maximum sum of any non-empty contiguous subarray."
+  },
+  "057": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "First line: print the maximum subarray sum.\nSecond line: print the elements of that subarray, space-separated."
+  },
+  "058": {
+    "input": "First line: integer N (number of days).\nSecond line: N space-separated stock prices.",
+    "output": "Print the maximum profit from one buy-then-sell transaction (0 if no profit)."
+  },
+  "059": {
+    "input": "First line: even integer N (size of the array).\nSecond line: N space-separated integers with equal counts of positives and negatives.",
+    "output": "Print the rearranged array alternating positive and negative elements starting with positive, space-separated."
+  },
+  "060": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the next lexicographically greater permutation space-separated (or lowest order if at the last)."
+  },
+  "061": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print all leader elements (greater than or equal to all elements to their right) in left-to-right order, space-separated."
+  },
+  "062": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the length of the longest sequence of consecutive integer values."
+  },
+  "063": {
+    "input": "First line: two space-separated integers R and C.\nNext R lines: C space-separated integers per row.",
+    "output": "Print the R x C matrix after setting every row and column containing a 0 to all 0s."
+  },
+  "064": {
+    "input": "First line: integer N (dimension of N x N matrix).\nNext N lines: N space-separated integers per row.",
+    "output": "Print the matrix rotated 90 degrees clockwise, row by row."
+  },
+  "065": {
+    "input": "First line: two space-separated integers R and C.\nNext R lines: C space-separated integers per row.",
+    "output": "Print all matrix elements in clockwise spiral order, space-separated."
+  },
+  "066": {
+    "input": "First line: two space-separated integers N and K.\nSecond line: N space-separated integers.",
+    "output": "Print the count of contiguous subarrays whose sum equals K."
+  },
+  "067": {
+    "input": "Single line: positive integer N (number of rows).",
+    "output": "Print the first N rows of Pascal's Triangle, each row on a new line with space-separated integers."
+  },
+  "068": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print all elements appearing strictly more than N/3 times in ascending order, space-separated (or -1 if none)."
+  },
+  "069": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print all unique triplets (a b c) in ascending order summing to 0, one per line (or None if empty)."
+  },
+  "070": {
+    "input": "First line: two space-separated integers N and target.\nSecond line: N space-separated integers.",
+    "output": "Print all unique quadruplets (a b c d) in ascending order summing to target, one per line (or None if empty)."
+  },
+  "071": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the length of the longest contiguous subarray with sum 0."
+  },
+  "072": {
+    "input": "First line: two space-separated integers N and K.\nSecond line: N space-separated integers.",
+    "output": "Print the count of contiguous subarrays whose bitwise XOR equals K."
+  },
+  "073": {
+    "input": "First line: integer N (number of intervals).\nNext N lines: two space-separated integers start and end.",
+    "output": "Print the merged non-overlapping intervals sorted by start, one start end pair per line."
+  },
+  "074": {
+    "input": "First line: two space-separated integers N and M.\nSecond line: N sorted integers. Third line: M sorted integers.",
+    "output": "Merge without extra space and print the resulting N elements of array 1 then M elements of array 2, space-separated."
+  },
+  "075": {
+    "input": "First line: integer N.\nSecond line: N space-separated integers from 1..N with one repeating and one missing.",
+    "output": "Print two space-separated integers: the repeating number followed by the missing number."
+  },
+  "076": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the total number of inversion pairs (i, j) with i < j and arr[i] > arr[j]."
+  },
+  "077": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the count of reverse pairs (i, j) with i < j and arr[i] > 2L * arr[j]."
+  },
+  "078": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the maximum product of any non-empty contiguous subarray."
+  },
+  "079": {
+    "input": "First line: two space-separated integers N and X.\nSecond line: N sorted space-separated integers.",
+    "output": "Print the 0-based index of X using binary search, or -1 if not found."
+  },
+  "080": {
+    "input": "First line: two space-separated integers N and X.\nSecond line: N sorted space-separated integers.",
+    "output": "Print the smallest 0-based index i such that arr[i] >= X (or N if all elements are < X)."
+  },
+  "081": {
+    "input": "First line: two space-separated integers N and X.\nSecond line: N sorted space-separated integers.",
+    "output": "Print the smallest 0-based index i such that arr[i] > X (or N if all elements are <= X)."
+  },
+  "082": {
+    "input": "First line: two space-separated integers N and X.\nSecond line: N sorted distinct space-separated integers.",
+    "output": "Print the 0-based index of X, or the index where X would be inserted in sorted order."
+  },
+  "083": {
+    "input": "First line: two space-separated integers N and X.\nSecond line: N sorted space-separated integers.",
+    "output": "Print the floor (<= X) and ceil (>= X) values in the array separated by a space (-1 if nonexistent)."
+  },
+  "084": {
+    "input": "First line: two space-separated integers N and X.\nSecond line: N sorted space-separated integers.",
+    "output": "Print the first and last 0-based indices of X separated by a space, or -1 -1 if absent."
+  },
+  "085": {
+    "input": "First line: two space-separated integers N and X.\nSecond line: N sorted space-separated integers.",
+    "output": "Print the total number of occurrences of X in the array."
+  },
+  "086": {
+    "input": "First line: two space-separated integers N and X.\nSecond line: N distinct space-separated integers from a rotated sorted array.",
+    "output": "Print the 0-based index of X, or -1 if not found."
+  },
+  "087": {
+    "input": "First line: two space-separated integers N and X.\nSecond line: N space-separated integers from a rotated sorted array (duplicates allowed).",
+    "output": "Print true if X exists in the array, otherwise false."
+  },
+  "088": {
+    "input": "First line: integer N (size of the array).\nSecond line: N distinct space-separated integers from a rotated sorted array.",
+    "output": "Print the minimum element in the array."
+  },
+  "089": {
+    "input": "First line: integer N (size of the array).\nSecond line: N distinct space-separated integers from a right-rotated sorted array.",
+    "output": "Print the number of times the sorted array has been rotated (0-based index of the minimum element)."
+  },
+  "090": {
+    "input": "First line: odd integer N.\nSecond line: N sorted integers where every element appears twice except one.",
+    "output": "Print the single element that appears only once."
+  },
+  "091": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the 0-based index of any peak element (strictly greater than its neighbors)."
+  },
+  "092": {
+    "input": "Single line: non-negative integer N.",
+    "output": "Print the floor of the square root of N."
+  },
+  "093": {
+    "input": "Single line: two space-separated integers N and M.",
+    "output": "Print the integer Nth root of M if it exists; otherwise print -1."
+  },
+  "094": {
+    "input": "First line: integers N (number of piles) and H (total hours).\nSecond line: N space-separated integers representing bananas in each pile.",
+    "output": "Print the minimum integer eating speed K to finish all bananas within H hours."
+  },
+  "095": {
+    "input": "First line: integers N (flowers), M (bouquets needed), and K (adjacent flowers per bouquet).\nSecond line: N space-separated integers representing bloom days.",
+    "output": "Print the minimum number of days required to make M bouquets, or -1 if impossible."
+  },
+  "096": {
+    "input": "First line: integers N (array size) and threshold.\nSecond line: N space-separated integers.",
+    "output": "Print the smallest positive integer divisor whose sum of ceiling divisions is <= threshold."
+  },
+  "097": {
+    "input": "First line: integers N (number of packages) and D (days).\nSecond line: N space-separated integers representing package weights.",
+    "output": "Print the minimum ship capacity required to ship all packages within D days."
+  },
+  "098": {
+    "input": "First line: integers N (array size) and K.\nSecond line: N space-separated strictly increasing positive integers.",
+    "output": "Print the Kth missing positive integer."
+  },
+  "099": {
+    "input": "First line: integers N (number of stalls) and K (number of cows).\nSecond line: N space-separated integers representing stall positions.",
+    "output": "Print the largest possible minimum distance between any two cows."
+  },
+  "100": {
+    "input": "First line: integers N (number of books) and M (number of students).\nSecond line: N space-separated integers representing pages in each book.",
+    "output": "Print the minimum possible maximum pages assigned to a student, or -1 if impossible."
+  },
+  "101": {
+    "input": "First line: integers N (array size) and K (number of subarrays).\nSecond line: N space-separated integers.",
+    "output": "Print the minimized largest sum among the K non-empty contiguous subarrays."
+  },
+  "102": {
+    "input": "First line: integers N (number of boards) and K (number of painters).\nSecond line: N space-separated integers representing board lengths.",
+    "output": "Print the minimum time required to paint all boards."
+  },
+  "103": {
+    "input": "First line: integers N (existing stations) and K (new stations to add).\nSecond line: N space-separated sorted integers representing station positions.",
+    "output": "Print the minimized maximum distance between adjacent gas stations (to 6 decimal places)."
+  },
+  "104": {
+    "input": "First line: integers N and M (sizes of the two sorted arrays).\nNext two lines: N space-separated integers, then M space-separated integers.",
+    "output": "Print the median of the combined sorted arrays."
+  },
+  "105": {
+    "input": "First line: integers N, M, and K.\nNext two lines: N space-separated sorted integers, then M space-separated sorted integers.",
+    "output": "Print the Kth smallest element (1-indexed) of the combined sorted arrays."
+  },
+  "106": {
+    "input": "First line: integers R and C (matrix dimensions).\nNext R lines: C space-separated sorted binary values (0 or 1) per row.",
+    "output": "Print the 0-based index of the row with the most 1s, or -1 if no 1 exists."
+  },
+  "107": {
+    "input": "First line: integers R, C, and target.\nNext R lines: C space-separated integers per row (sorted globally in row-major order).",
+    "output": "Print true if target is present in the matrix; otherwise print false."
+  },
+  "108": {
+    "input": "First line: integers R, C, and target.\nNext R lines: C space-separated integers per row (each row and column sorted).",
+    "output": "Print the 0-based row and column indices of target, or -1 -1 if not found."
+  },
+  "109": {
+    "input": "First line: integers R and C (matrix dimensions).\nNext R lines: C space-separated integers per row.",
+    "output": "Print the 0-based row and column indices of any peak element."
+  },
+  "110": {
+    "input": "First line: odd integers R and C (matrix dimensions).\nNext R lines: C space-separated row-wise sorted integers.",
+    "output": "Print the median element of the matrix."
+  },
+  "111": {
+    "input": "Single line: valid parentheses string S.",
+    "output": "Print S after removing the outermost parentheses of every primitive substring."
+  },
+  "112": {
+    "input": "Single line: string S containing words separated by spaces.",
+    "output": "Print S with word order reversed (single-space separated) and whether S is a palindrome."
+  },
+  "113": {
+    "input": "Single line: numeric string S.",
+    "output": "Print the largest-valued odd integer non-empty substring of S, or -1 if none exists."
+  },
+  "114": {
+    "input": "First line: integer N (number of strings).\nNext N lines: one string per line.",
+    "output": "Print the longest common prefix among all strings (or empty string if none)."
+  },
+  "115": {
+    "input": "First line: string S.\nSecond line: string T.",
+    "output": "Print true if S and T are isomorphic; otherwise print false."
+  },
+  "116": {
+    "input": "First line: string S.\nSecond line: string goal.",
+    "output": "Print true if goal is a rotation of S; otherwise print false."
+  },
+  "117": {
+    "input": "First line: string S.\nSecond line: string T.",
+    "output": "Print true if S and T are anagrams of each other; otherwise print false."
+  },
+  "118": {
+    "input": "Single line: string S.",
+    "output": "Print the characters of S sorted in decreasing order of frequency."
+  },
+  "119": {
+    "input": "Single line: valid parentheses expression string S.",
+    "output": "Print the maximum nesting depth of parentheses in S."
+  },
+  "120": {
+    "input": "First line: Roman numeral string R.\nSecond line: integer N (1 to 3999).",
+    "output": "Print the integer value of R on the first line and the Roman numeral for N on the second line."
+  },
+  "121": {
+    "input": "Single line: string S.",
+    "output": "Print the 32-bit signed integer parsed from S (clamped to int bounds)."
+  },
+  "122": {
+    "input": "First line: string S.\nSecond line: integer K (number of distinct characters).",
+    "output": "Print the count of substrings of S having exactly K distinct characters."
+  },
+  "123": {
+    "input": "Single line: string S.",
+    "output": "Print the longest palindromic substring of S."
+  },
+  "124": {
+    "input": "Single line: lowercase string S.",
+    "output": "Print the sum of beauty (max frequency minus min non-zero frequency) over all substrings."
+  },
+  "125": {
+    "input": "Single line: string S containing words separated by spaces.",
+    "output": "Print the words of S in reverse order separated by single spaces."
+  },
+  "126": {
+    "input": "First line: integer N (array size).\nSecond line: N space-separated integers.",
+    "output": "Construct a singly linked list from the array and print its node values space-separated."
+  },
+  "127": {
+    "input": "First line: integers N (list size) and val (value to insert).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print the linked list elements space-separated after inserting val."
+  },
+  "128": {
+    "input": "First line: integers N (list size) and target (value or 0-based index to delete).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print the linked list elements space-separated after deletion."
+  },
+  "129": {
+    "input": "First line: integer N (number of nodes).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print the length of the linked list."
+  },
+  "130": {
+    "input": "First line: integers N (list size) and key.\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print true if key exists in the linked list; otherwise print false."
+  },
+  "131": {
+    "input": "First line: integer N (array size).\nSecond line: N space-separated integers.",
+    "output": "Construct a doubly linked list and print its elements forward and backward on separate lines."
+  },
+  "132": {
+    "input": "First line: integers N (list size), pos (0-based index), and val.\nSecond line: N space-separated integers representing the doubly linked list.",
+    "output": "Print the doubly linked list elements space-separated after inserting val after pos."
+  },
+  "133": {
+    "input": "First line: integers N (list size) and pos (1-based position to delete).\nSecond line: N space-separated integers representing the doubly linked list.",
+    "output": "Print the doubly linked list elements space-separated after deleting the node at pos."
+  },
+  "134": {
+    "input": "First line: integer N (list size).\nSecond line: N space-separated integers representing the doubly linked list.",
+    "output": "Print the reversed doubly linked list elements space-separated."
+  },
+  "135": {
+    "input": "First line: integer N (list size).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print the value of the middle node (second middle if N is even)."
+  },
+  "136": {
+    "input": "First line: integer N (list size).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print the iteratively reversed linked list elements space-separated."
+  },
+  "137": {
+    "input": "First line: integer N (list size).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print the recursively reversed linked list elements space-separated."
+  },
+  "138": {
+    "input": "First line: integers N (list size) and pos (0-based tail connection index, -1 for no loop).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print true if the linked list has a cycle; otherwise print false."
+  },
+  "139": {
+    "input": "First line: integers N (list size) and pos (0-based tail connection index, -1 for no loop).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print the value of the cycle start node, or -1 if no cycle exists."
+  },
+  "140": {
+    "input": "First line: integers N (list size) and pos (0-based tail connection index, -1 for no loop).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print the number of nodes in the cycle, or 0 if no cycle exists."
+  },
+  "141": {
+    "input": "First line: integer N (list size).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print true if the linked list is a palindrome; otherwise print false."
+  },
+  "142": {
+    "input": "First line: integer N (list size).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print the linked list after grouping odd-indexed nodes before even-indexed nodes."
+  },
+  "143": {
+    "input": "First line: integers L (list size) and N (1-based position from the end).\nSecond line: L space-separated integers representing the linked list.",
+    "output": "Print the linked list elements space-separated after removing the Nth node from the end."
+  },
+  "144": {
+    "input": "First line: integer N (list size).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print the linked list elements space-separated after deleting the middle node."
+  },
+  "145": {
+    "input": "First line: integer N (list size).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print the sorted linked list elements space-separated."
+  },
+  "146": {
+    "input": "First line: integer N (list size).\nSecond line: N space-separated integers (each 0, 1, or 2).",
+    "output": "Print the sorted linked list elements space-separated."
+  },
+  "147": {
+    "input": "First line: integers N, M (list sizes) and skipA, skipB (0-based intersection indices, -1 if none).\nNext two lines: N integers for list A, then M integers for list B.",
+    "output": "Print the value of the intersection node, or -1 if the lists do not intersect."
+  },
+  "148": {
+    "input": "First line: integer N (number of digits).\nSecond line: N space-separated digits representing the number (most significant first).",
+    "output": "Print the digits of the resulting number space-separated after adding 1."
+  },
+  "149": {
+    "input": "First line: integers N and M (list sizes).\nNext two lines: N digits (reverse order), then M digits (reverse order).",
+    "output": "Print the digits of the sum linked list space-separated (reverse order)."
+  },
+  "150": {
+    "input": "First line: integers N (list size) and key.\nSecond line: N space-separated integers representing the doubly linked list.",
+    "output": "Print the doubly linked list elements space-separated after deleting all occurrences of key."
+  },
+  "151": {
+    "input": "First line: integers N (list size) and target.\nSecond line: N space-separated sorted distinct integers.",
+    "output": "Print all pairs summing to target, one pair per line (or -1 if none)."
+  },
+  "152": {
+    "input": "First line: integer N (list size).\nSecond line: N space-separated sorted integers.",
+    "output": "Print the doubly linked list elements space-separated with duplicates removed."
+  },
+  "153": {
+    "input": "First line: integers N (list size) and K (group size).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print the linked list elements space-separated after reversing every K nodes."
+  },
+  "154": {
+    "input": "First line: integers N (list size) and K (rotation steps).\nSecond line: N space-separated integers representing the linked list.",
+    "output": "Print the linked list elements space-separated after rotating right by K places."
+  },
+  "155": {
+    "input": "First line: integer N (number of top-level nodes).\nNext N lines: integer M_i (sublist size) followed by M_i space-separated sorted integers.",
+    "output": "Print all elements of the flattened sorted linked list space-separated."
+  },
+  "156": {
+    "input": "First line: integer N (list size).\nNext N lines: two space-separated integers val and randomIndex (-1 for null).",
+    "output": "Print each cloned node's val and its random node's val (or -1) on separate lines."
+  },
+  "157": {
+    "input": "Single line: string S.",
+    "output": "Print the 32-bit signed integer parsed recursively from S."
+  },
+  "158": {
+    "input": "Single line: double x and integer n separated by a space.",
+    "output": "Print x raised to the power n."
+  },
+  "159": {
+    "input": "Single line: long integer N (length of digit string).",
+    "output": "Print the count of good digit strings of length N modulo 1000000007."
+  },
+  "160": {
+    "input": "First line: integer N (stack size).\nSecond line: N space-separated integers (bottom to top).",
+    "output": "Print the sorted stack elements from top to bottom (descending) space-separated."
+  },
+  "161": {
+    "input": "First line: integer N (stack size).\nSecond line: N space-separated integers (bottom to top).",
+    "output": "Print the reversed stack elements from top to bottom space-separated."
+  },
+  "162": {
+    "input": "Single line: integer N (length of binary strings).",
+    "output": "Print all binary strings of length N without consecutive 1s, one per line."
+  },
+  "163": {
+    "input": "Single line: integer N (number of parenthesis pairs).",
+    "output": "Print all well-formed parentheses combinations of N pairs, one per line."
+  },
+  "164": {
+    "input": "Single line: string S.",
+    "output": "Print all subsequences (power set) of S, one per line."
+  },
+  "165": {
+    "input": "First line: integers N (array size) and K (target sum).\nSecond line: N space-separated integers.",
+    "output": "Print all subsequences summing to K, one subsequence, and the total count of such subsequences."
+  },
+  "166": {
+    "input": "First line: integers N (array size) and K (target sum).\nSecond line: N space-separated integers.",
+    "output": "Print the count of subsequences whose sum equals K."
+  },
+  "167": {
+    "input": "First line: integers N (array size) and K (target sum).\nSecond line: N space-separated integers.",
+    "output": "Print true if a subsequence with sum K exists; otherwise print false."
+  },
+  "168": {
+    "input": "First line: integers N (number of candidates) and target.\nSecond line: N space-separated distinct integers.",
+    "output": "Print all unique combinations summing to target (candidates reusable), one per line."
+  },
+  "169": {
+    "input": "First line: integers N (number of candidates) and target.\nSecond line: N space-separated integers.",
+    "output": "Print all unique combinations summing to target (each candidate used once), one per line."
+  },
+  "170": {
+    "input": "First line: integer N (array size).\nSecond line: N space-separated integers.",
+    "output": "Print all 2^N subset sums in non-decreasing order, space-separated."
+  },
+  "171": {
+    "input": "First line: integer N (array size).\nSecond line: N space-separated integers.",
+    "output": "Print all unique subsets, one subset per line."
+  },
+  "172": {
+    "input": "Single line: integers K (combination size) and N (target sum).",
+    "output": "Print all unique combinations of K distinct digits (1-9) summing to N, one per line."
+  },
+  "173": {
+    "input": "Single line: digit string S (digits 2-9).",
+    "output": "Print all possible letter combinations represented by S, one per line."
+  },
+  "174": {
+    "input": "Single line: string S.",
+    "output": "Print all possible palindrome partitionings of S, one partitioning per line."
+  },
+  "175": {
+    "input": "First line: integers R and C (grid dimensions) and string word.\nNext R lines: C space-separated characters per row.",
+    "output": "Print true if word can be formed in the grid; otherwise print false."
+  },
+  "176": {
+    "input": "Single line: integer N (board size).",
+    "output": "Print all distinct N-Queens solutions separated by blank lines."
+  },
+  "177": {
+    "input": "First line: integer N (maze dimension).\nNext N lines: N space-separated integers (0 or 1) per row.",
+    "output": "Print all valid paths from (0,0) to (N-1,N-1) using U/D/L/R in lexicographical order, or -1 if none."
+  },
+  "178": {
+    "input": "First line: string S and integer D (dictionary size).\nNext D lines: one dictionary word per line.",
+    "output": "Print true if S can be segmented into dictionary words; otherwise print false."
+  },
+  "179": {
+    "input": "First line: integers V (vertices), E (edges), and M (colors).\nNext E lines: two space-separated integers u and v representing an edge.",
+    "output": "Print true if the graph is M-colorable; otherwise print false."
+  },
+  "180": {
+    "input": "9 lines: 9 space-separated characters per line ('1'-'9' or '.' for empty).",
+    "output": "Print the solved 9x9 Sudoku board as 9 lines of 9 space-separated characters."
+  },
+  "181": {
+    "input": "First line: numeric string num.\nSecond line: integer target.",
+    "output": "Print all expressions formed using +, -, * that evaluate to target, one per line."
+  },
+  "182": {
+    "input": "Single line: two space-separated integers N and i (0-based bit index).",
+    "output": "Print the i-th bit of N, N with the i-th bit set, and N with the i-th bit cleared."
+  },
+  "183": {
+    "input": "Single line: two space-separated integers N and i (0-indexed bit position).",
+    "output": "Print true if the i-th bit of N is set (1), otherwise false."
+  },
+  "184": {
+    "input": "Single line: integer N.",
+    "output": "Print Odd if N is odd, otherwise Even."
+  },
+  "185": {
+    "input": "Single line: integer N.",
+    "output": "Print true if N is a power of 2, otherwise false."
+  },
+  "186": {
+    "input": "Single line: non-negative integer N.",
+    "output": "Print the count of set bits (1s) in the binary representation of N."
+  },
+  "187": {
+    "input": "Single line: non-negative integer N.",
+    "output": "Print the resulting integer after setting the rightmost unset bit (0) of N to 1."
+  },
+  "188": {
+    "input": "Single line: two space-separated integers A and B.",
+    "output": "Print the swapped values of A and B separated by a space."
+  },
+  "189": {
+    "input": "Single line: two space-separated integers dividend and divisor (divisor != 0).",
+    "output": "Print the truncated integer quotient clamped to the 32-bit signed integer range."
+  },
+  "190": {
+    "input": "Single line: two space-separated integers A and B.",
+    "output": "Print the minimum number of bit flips required to convert A to B."
+  },
+  "191": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers where every element except one appears twice.",
+    "output": "Print the element that appears an odd number of times."
+  },
+  "192": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print all subsets of the array, one subset per line (space-separated integers, empty line for the empty subset)."
+  },
+  "193": {
+    "input": "Single line: two space-separated integers L and R (0 <= L <= R).",
+    "output": "Print the bitwise XOR of all integers in the range [L, R]."
+  },
+  "194": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers where exactly two elements appear an odd number of times.",
+    "output": "Print the two odd-occurring numbers in ascending order, separated by a space."
+  },
+  "195": {
+    "input": "Single line: integer N (N >= 2).",
+    "output": "Print the distinct prime factors of N in ascending order, separated by spaces."
+  },
+  "196": {
+    "input": "Single line: positive integer N.",
+    "output": "Print all divisors of N in ascending order, separated by spaces."
+  },
+  "197": {
+    "input": "Single line: integer N (upper bound).",
+    "output": "Print all prime numbers from 2 to N inclusive, separated by spaces."
+  },
+  "198": {
+    "input": "Single line: integer N (N >= 2).",
+    "output": "Print the prime factorization of N (including repeated factors) in ascending order, separated by spaces."
+  },
+  "199": {
+    "input": "Single line: double X and integer N separated by a space.",
+    "output": "Print X raised to the power N (X^N)."
+  },
+  "200": {
+    "input": "First line: integers Q (operations count) and C (stack capacity).\nNext Q lines: '1 X' (push X), '2' (pop), '3' (top), or '4' (size).",
+    "output": "For each pop, top, or size operation, print the returned value (or -1 if empty) on a new line."
+  },
+  "201": {
+    "input": "First line: integers Q (operations count) and C (queue capacity).\nNext Q lines: '1 X' (enqueue X), '2' (dequeue), '3' (peek), or '4' (size).",
+    "output": "For each dequeue, peek, or size operation, print the returned value (or -1 if empty) on a new line."
+  },
+  "202": {
+    "input": "First line: integer Q (number of operations).\nNext Q lines: '1 X' (push X), '2' (pop), '3' (top), or '4' (isEmpty).",
+    "output": "For each pop, top, or isEmpty operation, print the returned value (-1 if empty for pop/top) on a new line."
+  },
+  "203": {
+    "input": "First line: integer Q (number of operations).\nNext Q lines: '1 X' (enqueue X), '2' (dequeue), '3' (peek), or '4' (isEmpty).",
+    "output": "For each dequeue, peek, or isEmpty operation, print the returned value (-1 if empty for dequeue/peek) on a new line."
+  },
+  "204": {
+    "input": "First line: integer Q (number of operations).\nNext Q lines: '1 X' (push X), '2' (pop), '3' (top), or '4' (size).",
+    "output": "For each pop, top, or size operation, print the returned value (or -1 if empty) on a new line."
+  },
+  "205": {
+    "input": "First line: integer Q (number of operations).\nNext Q lines: '1 X' (enqueue X), '2' (dequeue), '3' (peek), or '4' (size).",
+    "output": "For each dequeue, peek, or size operation, print the returned value (or -1 if empty) on a new line."
+  },
+  "206": {
+    "input": "Single line: string S containing brackets (), {}, and [].",
+    "output": "Print true if the brackets in S are balanced, otherwise false."
+  },
+  "207": {
+    "input": "First line: integer Q (number of operations).\nNext Q lines: '1 X' (push X), '2' (pop), '3' (top), or '4' (getMin).",
+    "output": "For each top or getMin operation, print the returned integer on a new line."
+  },
+  "208": {
+    "input": "Single line: infix expression string (operands, operators + - * / ^, and parentheses).",
+    "output": "Print the equivalent postfix expression string."
+  },
+  "209": {
+    "input": "Single line: prefix expression string.",
+    "output": "Print the equivalent parenthesized infix expression string."
+  },
+  "210": {
+    "input": "Single line: prefix expression string.",
+    "output": "Print the equivalent postfix expression string."
+  },
+  "211": {
+    "input": "Single line: postfix expression string.",
+    "output": "Print the equivalent prefix expression string."
+  },
+  "212": {
+    "input": "Single line: postfix expression string.",
+    "output": "Print the equivalent parenthesized infix expression string."
+  },
+  "213": {
+    "input": "Single line: infix expression string (operands, operators + - * / ^, and parentheses).",
+    "output": "Print the equivalent prefix expression string."
+  },
+  "214": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print N space-separated integers: the next greater element to the right for each element (-1 if none)."
+  },
+  "215": {
+    "input": "First line: integer N (size of the circular array).\nSecond line: N space-separated integers.",
+    "output": "Print N space-separated integers: the next greater element in circular order for each element (-1 if none)."
+  },
+  "216": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print N space-separated integers: the nearest smaller element to the left for each element (-1 if none)."
+  },
+  "217": {
+    "input": "First line: integers N (array size) and Q (number of queries).\nSecond line: N space-separated integers; third line: Q space-separated 0-based query indices.",
+    "output": "Print Q space-separated integers: the count of elements strictly greater than arr[idx] to its right."
+  },
+  "218": {
+    "input": "First line: integer N (number of elevation bars).\nSecond line: N space-separated non-negative integers.",
+    "output": "Print the total units of rainwater trapped."
+  },
+  "219": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the sum of minimums of all subarrays modulo 10^9 + 7."
+  },
+  "220": {
+    "input": "First line: integer N (number of asteroids).\nSecond line: N space-separated non-zero integers (positive moves right, negative moves left).",
+    "output": "Print the surviving asteroids in order separated by spaces (or an empty line if none survive)."
+  },
+  "221": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the sum of (max - min) across all subarrays."
+  },
+  "222": {
+    "input": "First line: numeric string NUM.\nSecond line: integer K (number of digits to remove).",
+    "output": "Print the smallest possible number as a string without leading zeros (or '0' if empty)."
+  },
+  "223": {
+    "input": "First line: integer N (number of histogram bars).\nSecond line: N space-separated non-negative integers (bar heights).",
+    "output": "Print the area of the largest rectangle in the histogram."
+  },
+  "224": {
+    "input": "First line: integers R and C (matrix dimensions).\nNext R lines: C space-separated binary integers (0 or 1).",
+    "output": "Print the area of the largest rectangle containing only 1s."
+  },
+  "225": {
+    "input": "First line: integers N (array size) and K (window size).\nSecond line: N space-separated integers.",
+    "output": "Print the maximum of each sliding window of size K, separated by spaces."
+  },
+  "226": {
+    "input": "First line: integer N (number of days).\nSecond line: N space-separated stock prices.",
+    "output": "Print N space-separated integers representing the stock span for each day."
+  },
+  "227": {
+    "input": "First line: integer N (number of people).\nNext N lines: N space-separated binary integers (M[i][j] = 1 if person i knows person j).",
+    "output": "Print the 0-based index of the celebrity, or -1 if none exists."
+  },
+  "228": {
+    "input": "First line: integers C (cache capacity) and Q (number of operations).\nNext Q lines: '1 K V' (put key K, value V) or '2 K' (get key K).",
+    "output": "For each get operation, print the value (or -1 if not found) on a new line."
+  },
+  "229": {
+    "input": "First line: integers C (cache capacity) and Q (number of operations).\nNext Q lines: '1 K V' (put key K, value V) or '2 K' (get key K).",
+    "output": "For each get operation, print the value (or -1 if not found) on a new line."
+  },
+  "230": {
+    "input": "Single line: string S.",
+    "output": "Print the length of the longest substring without repeating characters."
+  },
+  "231": {
+    "input": "First line: integers N (array size) and K (max flips allowed).\nSecond line: N space-separated binary integers (0 or 1).",
+    "output": "Print the maximum number of consecutive 1s achievable with at most K flips."
+  },
+  "232": {
+    "input": "First line: integer N (number of trees).\nSecond line: N space-separated integers (fruit types).",
+    "output": "Print the maximum number of fruits that can be collected using at most 2 distinct types."
+  },
+  "233": {
+    "input": "First line: string S of uppercase English letters.\nSecond line: integer K (max replacements allowed).",
+    "output": "Print the length of the longest substring with identical letters after at most K replacements."
+  },
+  "234": {
+    "input": "First line: integers N (array size) and GOAL (target sum).\nSecond line: N space-separated binary integers (0 or 1).",
+    "output": "Print the number of non-empty subarrays with sum equal to GOAL."
+  },
+  "235": {
+    "input": "First line: integers N (array size) and K (exact count of odd numbers).\nSecond line: N space-separated integers.",
+    "output": "Print the number of subarrays containing exactly K odd numbers."
+  },
+  "236": {
+    "input": "Single line: string S consisting only of characters 'a', 'b', and 'c'.",
+    "output": "Print the number of substrings containing at least one 'a', one 'b', and one 'c'."
+  },
+  "237": {
+    "input": "First line: integers N (total cards) and K (cards to pick).\nSecond line: N space-separated integers (card points).",
+    "output": "Print the maximum points obtainable by taking K cards from either end."
+  },
+  "238": {
+    "input": "First line: string S.\nSecond line: integer K (max distinct characters).",
+    "output": "Print the length of the longest substring containing at most K distinct characters."
+  },
+  "239": {
+    "input": "First line: integers N (array size) and K (exact distinct count).\nSecond line: N space-separated integers.",
+    "output": "Print the number of subarrays containing exactly K distinct integers."
+  },
+  "240": {
+    "input": "First line: string S.\nSecond line: string T.",
+    "output": "Print the minimum window substring of S containing all characters of T (or an empty line if none)."
+  },
+  "241": {
+    "input": "First line: string S.\nSecond line: string T.",
+    "output": "Print the minimum contiguous substring of S for which T is a subsequence (or an empty line if none)."
+  },
+  "242": {
+    "input": "First line: integer Q (number of operations).\nNext Q lines: '1 X' (insert X), '2' (extract max), or '3' (peek max).",
+    "output": "For each extract or peek operation, print the integer value (or -1 if empty) on a new line."
+  },
+  "243": {
+    "input": "First line: integer Q (number of operations).\nNext Q lines: '1 X' (insert X into min and max heaps), '2' (pop min), or '3' (pop max).",
+    "output": "For each pop operation, print the popped integer (or -1 if empty) on a new line."
+  },
+  "244": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print true if the array represents a valid min-heap, otherwise false."
+  },
+  "245": {
+    "input": "First line: integer N (size of the min-heap array).\nSecond line: N space-separated integers forming a min-heap.",
+    "output": "Print N space-separated integers representing the converted max-heap."
+  },
+  "246": {
+    "input": "First line: integers N (array size) and K.\nSecond line: N space-separated integers.",
+    "output": "Print the Kth largest element in the array."
+  },
+  "247": {
+    "input": "First line: integers N (array size) and K.\nSecond line: N space-separated integers.",
+    "output": "Print the Kth smallest element in the array."
+  },
+  "248": {
+    "input": "First line: integers N (array size) and K (max index displacement).\nSecond line: N space-separated integers.",
+    "output": "Print the sorted array as N space-separated integers."
+  },
+  "249": {
+    "input": "First line: integer M (number of sorted lists).\nNext M lines: integer L followed by L sorted space-separated integers.",
+    "output": "Print all elements merged in ascending order, separated by spaces."
+  },
+  "250": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print N space-separated integers representing the 1-based rank of each element."
+  },
+  "251": {
+    "input": "First line: integers M (number of tasks) and N (cooldown interval).\nSecond line: M space-separated uppercase task letters.",
+    "output": "Print the minimum number of intervals required to complete all tasks."
+  },
+  "252": {
+    "input": "First line: integers N (number of cards) and W (group size).\nSecond line: N space-separated integers (card values).",
+    "output": "Print true if the cards can be rearranged into groups of W consecutive cards, otherwise false."
+  },
+  "253": {
+    "input": "First line: integer Q (number of operations).\nNext Q lines: '1 U T' (postTweet), '2 U' (getNewsFeed), '3 A B' (follow), or '4 A B' (unfollow).",
+    "output": "For each getNewsFeed operation, print up to 10 most recent tweet IDs separated by spaces (or an empty line)."
+  },
+  "254": {
+    "input": "First line: integer N (number of ropes).\nSecond line: N space-separated positive integers (rope lengths).",
+    "output": "Print the minimum total cost to connect all ropes into one."
+  },
+  "255": {
+    "input": "First line: integers K and N (stream length).\nSecond line: N space-separated integers arriving sequentially.",
+    "output": "Print N space-separated integers: the Kth largest element after each insertion (-1 if fewer than K elements)."
+  },
+  "256": {
+    "input": "First line: integers N (size of arrays) and K (combinations to return).\nSecond and third lines: N space-separated integers each (arrays A and B).",
+    "output": "Print the K largest pair sums (A[i] + B[j]) in descending order, separated by spaces."
+  },
+  "257": {
+    "input": "First line: integer N (stream length).\nSecond line: N space-separated integers arriving sequentially.",
+    "output": "Print the running median after each insertion (as a double), separated by spaces."
+  },
+  "258": {
+    "input": "First line: integers N (array size) and K.\nSecond line: N space-separated integers.",
+    "output": "Print the K most frequent elements separated by spaces."
+  },
+  "259": {
+    "input": "First line: integers N (children count) and M (cookie count).\nSecond line: N greed factors; third line: M cookie sizes (space-separated).",
+    "output": "Print the maximum number of content children."
+  },
+  "260": {
+    "input": "First line: integers N (number of items) and W (knapsack capacity).\nNext N lines: two space-separated integers value and weight.",
+    "output": "Print the maximum value obtainable in the knapsack (formatted to 2 decimal places)."
+  },
+  "261": {
+    "input": "First line: integers N (number of coin denominations) and V (target amount).\nSecond line: N space-separated positive coin denominations.",
+    "output": "Print the minimum number of coins required to form amount V (or -1 if impossible)."
+  },
+  "262": {
+    "input": "First line: integer N (number of customers).\nSecond line: N space-separated bills (5, 10, or 20).",
+    "output": "Print true if exact change can be provided to every customer, otherwise false."
+  },
+  "263": {
+    "input": "Single line: string S containing '(', ')', and '*'.",
+    "output": "Print true if S can represent a valid parenthesis string, otherwise false."
+  },
+  "264": {
+    "input": "First line: integer N (number of meetings).\nSecond line: N start times; third line: N end times (space-separated).",
+    "output": "Print the maximum number of non-overlapping meetings that can be scheduled."
+  },
+  "265": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated non-negative integers (max jump lengths).",
+    "output": "Print true if the last index is reachable from index 0, otherwise false."
+  },
+  "266": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated non-negative integers (max jump lengths).",
+    "output": "Print the minimum number of jumps needed to reach the last index."
+  },
+  "267": {
+    "input": "First line: integer N (number of trains).\nSecond line: N arrival times; third line: N departure times (HHMM integers).",
+    "output": "Print the minimum number of railway platforms required."
+  },
+  "268": {
+    "input": "First line: integer N (number of jobs).\nNext N lines: three space-separated integers id, deadline, and profit.",
+    "output": "Print two space-separated integers: the count of scheduled jobs and the maximum total profit."
+  },
+  "269": {
+    "input": "First line: integer N (number of children).\nSecond line: N space-separated integers (ratings).",
+    "output": "Print the minimum total number of candies required."
+  },
+  "270": {
+    "input": "First line: integer N (number of processes).\nSecond line: N space-separated positive integers (burst times, all arriving at t=0).",
+    "output": "Print the average waiting time."
+  },
+  "271": {
+    "input": "First line: integers N (page references count) and C (cache capacity).\nSecond line: N space-separated integer page IDs.",
+    "output": "Print the total number of page faults."
+  },
+  "272": {
+    "input": "First line: integer N (number of existing sorted non-overlapping intervals).\nNext N lines: start and end of each interval; last line: start and end of newInterval.",
+    "output": "Print the merged intervals in sorted order, one 'start end' pair per line."
+  },
+  "273": {
+    "input": "First line: integer N (number of intervals).\nNext N lines: two space-separated integers start and end.",
+    "output": "Print the merged non-overlapping intervals in sorted order, one 'start end' pair per line."
+  },
+  "274": {
+    "input": "First line: integer N (number of intervals).\nNext N lines: two space-separated integers start and end for each interval.",
+    "output": "Print the minimum number of intervals to remove to make the rest non-overlapping."
+  },
+  "275": {
+    "input": "Single integer i (1-based level of a binary tree).",
+    "output": "Print the maximum number of nodes possible at level i."
+  },
+  "276": {
+    "input": "First line: integer N (number of nodes).\nSecond line: N space-separated integers representing level-order node values.",
+    "output": "Print the preorder traversal of the constructed binary tree."
+  },
+  "277": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the level-order traversal of the constructed binary tree."
+  },
+  "278": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print preorder, inorder, and postorder traversals on separate lines."
+  },
+  "279": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the space-separated preorder traversal of the binary tree."
+  },
+  "280": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the space-separated inorder traversal of the binary tree."
+  },
+  "281": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the space-separated postorder traversal of the binary tree."
+  },
+  "282": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the level-order (or spiral) traversal, one level per line."
+  },
+  "283": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the space-separated iterative preorder traversal."
+  },
+  "284": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the space-separated iterative inorder traversal."
+  },
+  "285": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the space-separated postorder traversal computed using two stacks."
+  },
+  "286": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the space-separated postorder traversal computed using one stack."
+  },
+  "287": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print preorder, inorder, and postorder traversals on three separate lines."
+  },
+  "288": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the maximum depth (height) of the binary tree."
+  },
+  "289": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print true if the binary tree is height-balanced, otherwise false."
+  },
+  "290": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the diameter (length of longest path in edges) of the binary tree."
+  },
+  "291": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the maximum path sum in the binary tree."
+  },
+  "292": {
+    "input": "First line: space-separated level-order tokens of tree 1 (\"null\" for empty).\nSecond line: space-separated level-order tokens of tree 2 (\"null\" for empty).",
+    "output": "Print true if both trees are identical, otherwise false."
+  },
+  "293": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the zig-zag level-order traversal, one level per line."
+  },
+  "294": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the space-separated anti-clockwise boundary traversal."
+  },
+  "295": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print nodes grouped by vertical column from left to right, one column per line."
+  },
+  "296": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the space-separated top view of the binary tree from left to right."
+  },
+  "297": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the space-separated bottom view of the binary tree from left to right."
+  },
+  "298": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the right view and left view of the binary tree on separate lines."
+  },
+  "299": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print true if the binary tree is symmetric around its center, otherwise false."
+  },
+  "300": {
+    "input": "First line: space-separated level-order tokens (\"null\" for empty).\nSecond line: integer target node value.",
+    "output": "Print the space-separated path from root to target, or -1 if not found."
+  },
+  "301": {
+    "input": "First line: space-separated level-order tokens (\"null\" for empty).\nSecond line: two space-separated integers p and q.",
+    "output": "Print the value of the lowest common ancestor of p and q."
+  },
+  "302": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the maximum width among all levels of the binary tree."
+  },
+  "303": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print true if every non-leaf node equals the sum of its children, otherwise false."
+  },
+  "304": {
+    "input": "First line: space-separated level-order tokens (\"null\" for empty).\nSecond line: two space-separated integers target and K.",
+    "output": "Print space-separated node values at distance K from target."
+  },
+  "305": {
+    "input": "First line: space-separated level-order tokens (\"null\" for empty).\nSecond line: integer start node value.",
+    "output": "Print the minimum time required to burn the entire binary tree."
+  },
+  "306": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the total number of nodes in the complete binary tree."
+  },
+  "307": {
+    "input": "Single line: two space-separated traversal names from {PREORDER, INORDER, POSTORDER}.",
+    "output": "Print true if the two traversals uniquely determine a binary tree, otherwise false."
+  },
+  "308": {
+    "input": "First line: integer N (number of nodes).\nSecond and third lines: N space-separated integers for preorder and inorder traversals.",
+    "output": "Print the level-order traversal of the constructed binary tree."
+  },
+  "309": {
+    "input": "First line: integer N (number of nodes).\nSecond and third lines: N space-separated integers for inorder and postorder traversals.",
+    "output": "Print the level-order traversal of the constructed binary tree."
+  },
+  "310": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the serialized string and the deserialized tree's level-order traversal."
+  },
+  "311": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the space-separated Morris preorder traversal."
+  },
+  "312": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the space-separated Morris inorder traversal."
+  },
+  "313": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print space-separated values following the right pointers of the flattened list."
+  },
+  "314": {
+    "input": "First line: integer N (number of nodes).\nSecond line: N space-separated integers representing an inorder traversal.",
+    "output": "Print true if the array represents a valid BST inorder traversal, otherwise false."
+  },
+  "315": {
+    "input": "First line: space-separated level-order tokens of a BST (\"null\" for empty).\nSecond line: integer val to search.",
+    "output": "Print the level-order traversal of the subtree rooted at val, or -1 if not found."
+  },
+  "316": {
+    "input": "Single line: space-separated level-order tokens of a BST (integers or \"null\" for empty).",
+    "output": "Print the minimum and maximum values in the BST separated by a space."
+  },
+  "317": {
+    "input": "First line: space-separated level-order tokens of a BST (\"null\" for empty).\nSecond line: integer key.",
+    "output": "Print the ceil of key in the BST, or -1 if no ceil exists."
+  },
+  "318": {
+    "input": "First line: space-separated level-order tokens of a BST (\"null\" for empty).\nSecond line: integer key.",
+    "output": "Print the floor of key in the BST, or -1 if no floor exists."
+  },
+  "319": {
+    "input": "First line: space-separated level-order tokens of a BST (\"null\" for empty).\nSecond line: integer val to insert.",
+    "output": "Print the inorder traversal of the updated BST."
+  },
+  "320": {
+    "input": "First line: space-separated level-order tokens of a BST (\"null\" for empty).\nSecond line: integer key to delete.",
+    "output": "Print the inorder traversal of the BST after deleting key."
+  },
+  "321": {
+    "input": "First line: space-separated level-order tokens of a BST (\"null\" for empty).\nSecond line: integer K.",
+    "output": "Print the K-th smallest and K-th largest elements separated by a space."
+  },
+  "322": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print true if the tree is a valid Binary Search Tree, otherwise false."
+  },
+  "323": {
+    "input": "First line: space-separated level-order tokens of a BST (\"null\" for empty).\nSecond line: two space-separated integers p and q.",
+    "output": "Print the value of the lowest common ancestor of p and q."
+  },
+  "324": {
+    "input": "First line: integer N (number of nodes).\nSecond line: N space-separated integers representing the preorder traversal of a BST.",
+    "output": "Print the level-order traversal of the constructed BST."
+  },
+  "325": {
+    "input": "First line: space-separated level-order tokens of a BST (\"null\" for empty).\nSecond line: integer key.",
+    "output": "Print the inorder predecessor and successor of key (-1 if absent)."
+  },
+  "326": {
+    "input": "First line: space-separated level-order tokens of BST 1 (\"null\" for empty).\nSecond line: space-separated level-order tokens of BST 2 (\"null\" for empty).",
+    "output": "Print the sorted space-separated node values of the merged BSTs."
+  },
+  "327": {
+    "input": "First line: space-separated level-order tokens of a BST (\"null\" for empty).\nSecond line: integer target sum K.",
+    "output": "Print true if two distinct nodes sum to K, otherwise false."
+  },
+  "328": {
+    "input": "Single line: space-separated level-order tokens of a BST with two swapped nodes (\"null\" for empty).",
+    "output": "Print the inorder traversal of the recovered BST."
+  },
+  "329": {
+    "input": "Single line: space-separated level-order tokens (integers or \"null\" for empty nodes).",
+    "output": "Print the size (number of nodes) of the largest BST subtree."
+  },
+  "330": {
+    "input": "Single integer N (number of vertices).",
+    "output": "Print the total number of distinct undirected graphs possible with N vertices."
+  },
+  "331": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two space-separated integers u and v per undirected edge.",
+    "output": "Print the adjacency list for each vertex from 0 to V-1."
+  },
+  "332": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two space-separated integers u and v per undirected edge.",
+    "output": "Print the adjacency list for each vertex from 0 to V-1."
+  },
+  "333": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two space-separated integers u and v per undirected edge.",
+    "output": "Print the number of connected components in the graph."
+  },
+  "334": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two space-separated integers u and v per edge.",
+    "output": "Print the space-separated BFS traversal starting from vertex 0."
+  },
+  "335": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two space-separated integers u and v per edge.",
+    "output": "Print the space-separated DFS traversal starting from vertex 0."
+  },
+  "336": {
+    "input": "First line: integer N (number of cities).\nNext N lines: N space-separated 0/1 values forming the adjacency matrix.",
+    "output": "Print the total number of provinces."
+  },
+  "337": {
+    "input": "First line: two integers R (rows) and C (columns).\nNext R lines: C space-separated 0/1 grid values.",
+    "output": "Print the number of connected components (islands) of 1s."
+  },
+  "338": {
+    "input": "First line: two integers R (rows) and C (columns).\nNext R lines: C space-separated integers (0: empty, 1: fresh, 2: rotten).",
+    "output": "Print the minimum minutes until no fresh orange remains, or -1 if impossible."
+  },
+  "339": {
+    "input": "First line: five integers R, C, sr, sc, and newColor.\nNext R lines: C space-separated integers representing the image grid.",
+    "output": "Print the updated R x C grid after flood fill."
+  },
+  "340": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two space-separated integers u and v per undirected edge.",
+    "output": "Print true if the undirected graph contains a cycle (using BFS), otherwise false."
+  },
+  "341": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two space-separated integers u and v per undirected edge.",
+    "output": "Print true if the undirected graph contains a cycle (using DFS), otherwise false."
+  },
+  "342": {
+    "input": "First line: two integers R (rows) and C (columns).\nNext R lines: C space-separated 0/1 grid values.",
+    "output": "Print the R x C matrix of shortest distances to the nearest 0 for each cell."
+  },
+  "343": {
+    "input": "First line: two integers R (rows) and C (columns).\nNext R lines: C space-separated characters ('X' or 'O').",
+    "output": "Print the updated R x C board after capturing all surrounded 'O' regions."
+  },
+  "344": {
+    "input": "First line: two integers R (rows) and C (columns).\nNext R lines: C space-separated 0/1 grid values.",
+    "output": "Print the number of land cells (1s) that cannot reach the grid boundary."
+  },
+  "345": {
+    "input": "First line: beginWord, endWord, and integer N (dictionary size).\nSecond line: N space-separated dictionary words.",
+    "output": "Print the length of the shortest transformation sequence, or 0 if none exists."
+  },
+  "346": {
+    "input": "First line: beginWord, endWord, and integer N (dictionary size).\nSecond line: N space-separated dictionary words.",
+    "output": "Print all shortest transformation sequences, one sequence per line."
+  },
+  "347": {
+    "input": "First line: two integers R (rows) and C (columns).\nNext R lines: C space-separated 0/1 grid values.",
+    "output": "Print the count of distinct island shapes."
+  },
+  "348": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two space-separated integers u and v per undirected edge.",
+    "output": "Print true if the graph is bipartite, otherwise false."
+  },
+  "349": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two space-separated integers u and v per directed edge.",
+    "output": "Print true if the directed graph contains a cycle (using DFS), otherwise false."
+  },
+  "350": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two space-separated integers u and v per directed edge.",
+    "output": "Print a space-separated topological ordering of the vertices."
+  },
+  "351": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two space-separated integers u and v per directed edge.",
+    "output": "Print a space-separated topological ordering using Kahn's BFS algorithm."
+  },
+  "352": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two space-separated integers u and v per directed edge.",
+    "output": "Print true if the directed graph contains a cycle (using BFS), otherwise false."
+  },
+  "353": {
+    "input": "First line: two integers numCourses and P (number of prerequisites).\nNext P lines: two space-separated integers a and b (must take b before a).",
+    "output": "Print true if it is possible to finish all courses, otherwise false."
+  },
+  "354": {
+    "input": "First line: two integers numCourses and P (number of prerequisites).\nNext P lines: two space-separated integers a and b (must take b before a).",
+    "output": "Print a valid space-separated course order, or -1 if impossible."
+  },
+  "355": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two space-separated integers u and v per directed edge.",
+    "output": "Print all eventual safe nodes in ascending order separated by spaces."
+  },
+  "356": {
+    "input": "First line: two integers N (number of words) and K (alphabet size).\nSecond line: N space-separated words sorted in the alien language.",
+    "output": "Print a valid string of the K characters in alien dictionary order."
+  },
+  "357": {
+    "input": "First line: three integers V (vertices), E (edges), and src.\nNext E lines: two space-separated integers u and v per undirected unit-weight edge.",
+    "output": "Print V space-separated shortest distances from src (-1 if unreachable)."
+  },
+  "358": {
+    "input": "First line: three integers V (vertices), E (edges), and src.\nNext E lines: three space-separated integers u, v, and w per weighted directed edge.",
+    "output": "Print V space-separated shortest distances from src (-1 if unreachable)."
+  },
+  "359": {
+    "input": "First line: three integers V (vertices), E (edges), and src.\nNext E lines: three space-separated integers u, v, and w (non-negative weight).",
+    "output": "Print V space-separated shortest distances from src."
+  },
+  "360": {
+    "input": "First line: three integers V (vertices), E (edges), and src.\nNext E lines: three space-separated integers u, v, and w (non-negative weight).",
+    "output": "Print shortest distances from src and the relaxation counts comparing Queue vs PriorityQueue."
+  },
+  "361": {
+    "input": "First line: six integers R, C, sr, sc, dr, and dc.\nNext R lines: C space-separated 0/1 grid values.",
+    "output": "Print the shortest path length from (sr, sc) to (dr, dc), or -1 if unreachable."
+  },
+  "362": {
+    "input": "First line: two integers R (rows) and C (columns).\nNext R lines: C space-separated height integers.",
+    "output": "Print the minimum effort required to travel from top-left to bottom-right."
+  },
+  "363": {
+    "input": "First line: five integers N (cities), E (flights), src, dst, and K (max stops).\nNext E lines: three space-separated integers u, v, and price.",
+    "output": "Print the cheapest flight price from src to dst within K stops, or -1."
+  },
+  "364": {
+    "input": "First line: three integers N (1-indexed nodes), E (edges), and K (source).\nNext E lines: three space-separated integers u, v, and w (travel time).",
+    "output": "Print the minimum time for all N nodes to receive the signal, or -1."
+  },
+  "365": {
+    "input": "First line: two integers N (vertices, 0 to N-1) and M (edges).\nNext M lines: three integers u, v, w (undirected edge weight).",
+    "output": "Print the number of shortest paths from vertex 0 to N-1 modulo 10^9+7."
+  },
+  "366": {
+    "input": "First line: two integers start and end.\nSecond line: integer N, followed by N space-separated multiplier integers.",
+    "output": "Print the minimum multiplications mod 100000 to reach end from start, or -1 if impossible."
+  },
+  "367": {
+    "input": "First line: three integers V (vertices), E (edges), and S (source).\nNext E lines: three integers u, v, w (directed edge weight).",
+    "output": "Print V space-separated shortest distances from S (100000000 if unreachable), or -1 on negative cycle."
+  },
+  "368": {
+    "input": "First line: integer N (number of vertices).\nNext N lines: N space-separated integers for the adjacency matrix (-1 for no edge).",
+    "output": "Print the N x N all-pairs shortest-distance matrix (-1 if unreachable)."
+  },
+  "369": {
+    "input": "First line: three integers N (cities), M (edges), and threshold.\nNext M lines: three integers u, v, w (undirected edge weight).",
+    "output": "Print the city index with the fewest reachable cities within threshold (largest index on tie)."
+  },
+  "370": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: three integers u, v, w (undirected edge weight).",
+    "output": "Print the total weight of the Minimum Spanning Tree."
+  },
+  "371": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: three integers u, v, w (undirected edge weight).",
+    "output": "Print the total weight of the Minimum Spanning Tree using Prim's algorithm."
+  },
+  "372": {
+    "input": "First line: two integers N (nodes 0..N-1) and Q (queries).\nNext Q lines: \"1 u v\" (union by rank) or \"2 u v\" (same-set query).",
+    "output": "For each type-2 query, print true or false on a new line."
+  },
+  "373": {
+    "input": "First line: two integers N (nodes 0..N-1) and Q (queries).\nNext Q lines: \"1 u v\" (union by size) or \"2 u v\" (same-set query).",
+    "output": "For each type-2 query, print true or false on a new line."
+  },
+  "374": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: three integers u, v, w (undirected edge weight).",
+    "output": "Print the total weight of the Minimum Spanning Tree using Kruskal's algorithm."
+  },
+  "375": {
+    "input": "First line: two integers N (computers) and M (cables).\nNext M lines: two integers u and v (undirected connection).",
+    "output": "Print the minimum operations to connect all computers, or -1 if impossible."
+  },
+  "376": {
+    "input": "First line: integer N (number of stones).\nNext N lines: two integers r and c (0-indexed coordinates of each stone).",
+    "output": "Print the maximum number of stones that can be removed."
+  },
+  "377": {
+    "input": "First line: integer N (number of accounts).\nNext N lines: account name, integer K (email count), and K space-separated emails.",
+    "output": "Print each merged account on a new line as the name followed by sorted unique emails."
+  },
+  "378": {
+    "input": "First line: three integers R (rows), C (columns), and K (operations).\nNext K lines: two integers r and c (cell turned into land).",
+    "output": "Print K space-separated integers showing the island count after each operation."
+  },
+  "379": {
+    "input": "First line: integer N (size of N x N binary grid).\nNext N lines: N space-separated integers (0 or 1).",
+    "output": "Print the maximum island size after flipping at most one 0 to 1."
+  },
+  "380": {
+    "input": "First line: integer N (size of N x N elevation grid).\nNext N lines: N space-separated elevation integers.",
+    "output": "Print the minimum time required to swim from (0, 0) to (N-1, N-1)."
+  },
+  "381": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two integers u and v (undirected edge).",
+    "output": "Print each bridge edge \"u v\" on a new line, or None if no bridges exist."
+  },
+  "382": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two integers u and v (undirected edge).",
+    "output": "Print sorted articulation point indices separated by spaces, or -1 if none."
+  },
+  "383": {
+    "input": "First line: two integers V (vertices) and E (edges).\nNext E lines: two integers u and v (directed edge).",
+    "output": "Print the number of strongly connected components."
+  },
+  "384": {
+    "input": "First line: integer N (0-indexed Fibonacci term).",
+    "output": "Print the Nth Fibonacci number."
+  },
+  "385": {
+    "input": "First line: integer N (number of stairs).",
+    "output": "Print the number of distinct ways to climb N stairs using 1 or 2 steps."
+  },
+  "386": {
+    "input": "First line: integer N (number of stairs).\nSecond line: N space-separated integers (stair heights).",
+    "output": "Print the minimum total energy to reach stair N-1 from stair 0."
+  },
+  "387": {
+    "input": "First line: two integers N (stairs) and K (max jump distance).\nSecond line: N space-separated integers (stair heights).",
+    "output": "Print the minimum total energy to reach stair N-1 from stair 0."
+  },
+  "388": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the maximum sum of a subsequence with no adjacent elements."
+  },
+  "389": {
+    "input": "First line: integer N (number of houses arranged in a circle).\nSecond line: N space-separated integers (money in each house).",
+    "output": "Print the maximum money that can be robbed without robbing adjacent houses."
+  },
+  "390": {
+    "input": "First line: integer N (number of days).\nNext N lines: three space-separated integers (points for activities 0, 1, 2).",
+    "output": "Print the maximum merit points without repeating an activity on consecutive days."
+  },
+  "391": {
+    "input": "First line: two integers M (rows) and N (columns).",
+    "output": "Print the number of unique paths from (0, 0) to (M-1, N-1) moving right or down."
+  },
+  "392": {
+    "input": "First line: two integers M (rows) and N (columns).\nNext M lines: N space-separated integers (0 for free, 1 for obstacle).",
+    "output": "Print the number of unique obstacle-free paths from (0, 0) to (M-1, N-1)."
+  },
+  "393": {
+    "input": "First line: two integers M (rows) and N (columns).\nNext M lines: N space-separated cell cost integers.",
+    "output": "Print the minimum path sum from (0, 0) to (M-1, N-1) moving right or down."
+  },
+  "394": {
+    "input": "First line: integer N (rows in the triangle).\nNext N lines: row i contains i+1 space-separated integers.",
+    "output": "Print the minimum path sum from the top element to the bottom row."
+  },
+  "395": {
+    "input": "First line: two integers M (rows) and N (columns).\nNext M lines: N space-separated integers.",
+    "output": "Print the minimum falling path sum from the first row to the last row."
+  },
+  "396": {
+    "input": "First line: two integers R (rows) and C (columns).\nNext R lines: C space-separated integers (chocolates in each cell).",
+    "output": "Print the maximum total chocolates collected by both friends starting at (0, 0) and (0, C-1)."
+  },
+  "397": {
+    "input": "First line: two integers N (array size) and K (target sum).\nSecond line: N space-separated non-negative integers.",
+    "output": "Print true if a subset sums to K, otherwise false."
+  },
+  "398": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated positive integers.",
+    "output": "Print true if the array can be partitioned into two equal-sum subsets, otherwise false."
+  },
+  "399": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated non-negative integers.",
+    "output": "Print the minimum absolute difference between the sums of two subsets."
+  },
+  "400": {
+    "input": "First line: two integers N (array size) and K (target sum).\nSecond line: N space-separated non-negative integers.",
+    "output": "Print the number of subsets with sum equal to K modulo 10^9+7."
+  },
+  "401": {
+    "input": "First line: two integers N (array size) and D (target difference).\nSecond line: N space-separated non-negative integers.",
+    "output": "Print the number of partitions with subset difference D modulo 10^9+7."
+  },
+  "402": {
+    "input": "First line: two integers N (children) and M (cookies).\nSecond line: N greed factors; Third line: M cookie sizes (space-separated).",
+    "output": "Print the maximum number of content children."
+  },
+  "403": {
+    "input": "First line: two integers N (coin types) and T (target amount).\nSecond line: N space-separated coin denominations.",
+    "output": "Print the minimum number of coins needed to make T, or -1 if impossible."
+  },
+  "404": {
+    "input": "First line: two integers N (array size) and T (target sum).\nSecond line: N space-separated integers.",
+    "output": "Print the number of ways to assign + or - signs to reach target T."
+  },
+  "405": {
+    "input": "First line: two integers N (coin types) and T (target amount).\nSecond line: N space-separated coin denominations.",
+    "output": "Print the number of combinations of coins that sum to T."
+  },
+  "406": {
+    "input": "First line: two integers N (items) and W (knapsack capacity).\nSecond line: N item values; Third line: N item weights (space-separated).",
+    "output": "Print the maximum value achievable with unlimited copies of each item."
+  },
+  "407": {
+    "input": "First line: integer N (length of the rod).\nSecond line: N space-separated integers (prices for lengths 1 to N).",
+    "output": "Print the maximum obtainable value by cutting and selling the rod."
+  },
+  "408": {
+    "input": "First line: string S1.\nSecond line: string S2.",
+    "output": "Print the length of the longest common subsequence of S1 and S2."
+  },
+  "409": {
+    "input": "First line: string S1.\nSecond line: string S2.",
+    "output": "Print one longest common subsequence string of S1 and S2."
+  },
+  "410": {
+    "input": "First line: string S1.\nSecond line: string S2.",
+    "output": "Print the length of the longest common substring of S1 and S2."
+  },
+  "411": {
+    "input": "First line: string S.",
+    "output": "Print the length of the longest palindromic subsequence in S."
+  },
+  "412": {
+    "input": "First line: string S.",
+    "output": "Print the minimum number of character insertions to make S a palindrome."
+  },
+  "413": {
+    "input": "First line: string S1.\nSecond line: string S2.",
+    "output": "Print the minimum total insertions and deletions to convert S1 to S2."
+  },
+  "414": {
+    "input": "First line: string S1.\nSecond line: string S2.",
+    "output": "Print a shortest common supersequence string of S1 and S2."
+  },
+  "415": {
+    "input": "First line: source string S.\nSecond line: target string T.",
+    "output": "Print the number of distinct subsequences of S equal to T modulo 10^9+7."
+  },
+  "416": {
+    "input": "First line: string S1.\nSecond line: string S2.",
+    "output": "Print the minimum edit operations (insert, delete, replace) to convert S1 to S2."
+  },
+  "417": {
+    "input": "First line: pattern string P (may contain ? and *).\nSecond line: text string T.",
+    "output": "Print true if pattern P matches the entire text T, otherwise false."
+  },
+  "418": {
+    "input": "First line: integer N (number of days).\nSecond line: N space-separated stock prices.",
+    "output": "Print the maximum profit from at most one buy and one sell."
+  },
+  "419": {
+    "input": "First line: integer N (number of days).\nSecond line: N space-separated stock prices.",
+    "output": "Print the maximum profit with unlimited non-overlapping transactions."
+  },
+  "420": {
+    "input": "First line: integer N (number of days).\nSecond line: N space-separated stock prices.",
+    "output": "Print the maximum profit with at most two transactions."
+  },
+  "421": {
+    "input": "First line: two integers N (days) and K (max transactions).\nSecond line: N space-separated stock prices.",
+    "output": "Print the maximum profit with at most K transactions."
+  },
+  "422": {
+    "input": "First line: integer N (number of days).\nSecond line: N space-separated stock prices.",
+    "output": "Print the maximum profit with a 1-day cooldown after each sale."
+  },
+  "423": {
+    "input": "First line: two integers N (days) and fee (transaction fee).\nSecond line: N space-separated stock prices.",
+    "output": "Print the maximum profit after paying the fee per completed transaction."
+  },
+  "424": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the length of the longest strictly increasing subsequence."
+  },
+  "425": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the elements of a longest strictly increasing subsequence separated by spaces."
+  },
+  "426": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the length of the longest strictly increasing subsequence using binary search."
+  },
+  "427": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated positive integers.",
+    "output": "Print the elements of the largest divisible subset separated by spaces."
+  },
+  "428": {
+    "input": "First line: integer N (number of words).\nSecond line: N space-separated lowercase words.",
+    "output": "Print the length of the longest possible word chain."
+  },
+  "429": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the length of the longest bitonic subsequence."
+  },
+  "430": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated integers.",
+    "output": "Print the total number of longest strictly increasing subsequences."
+  },
+  "431": {
+    "input": "First line: integer N (length of dimension array).\nSecond line: N space-separated integers (matrix dimensions).",
+    "output": "Print the minimum number of scalar multiplications needed."
+  },
+  "432": {
+    "input": "First line: integer N (length of dimension array).\nSecond line: N space-separated integers (matrix dimensions).",
+    "output": "Print the minimum scalar multiplications using bottom-up DP."
+  },
+  "433": {
+    "input": "First line: two integers N (stick length) and C (number of cuts).\nSecond line: C space-separated integers (cut positions).",
+    "output": "Print the minimum total cost to perform all cuts."
+  },
+  "434": {
+    "input": "First line: integer N (number of balloons).\nSecond line: N space-separated integers (balloon values).",
+    "output": "Print the maximum coins obtainable by bursting all balloons."
+  },
+  "435": {
+    "input": "First line: boolean expression string using T, F, &, |, and ^.",
+    "output": "Print the number of ways to parenthesize the expression to evaluate to true modulo 10^9+7."
+  },
+  "436": {
+    "input": "First line: string S.",
+    "output": "Print the minimum cuts needed to partition S so every substring is a palindrome."
+  },
+  "437": {
+    "input": "First line: two integers N (array size) and K (max partition length).\nSecond line: N space-separated integers.",
+    "output": "Print the maximum sum after partitioning into subarrays of length at most K."
+  },
+  "438": {
+    "input": "First line: two integers R (rows) and C (columns).\nNext R lines: C space-separated integers (0 or 1).",
+    "output": "Print the area of the largest rectangle containing only 1s."
+  },
+  "439": {
+    "input": "First line: two integers R (rows) and C (columns).\nNext R lines: C space-separated integers (0 or 1).",
+    "output": "Print the total count of square submatrices filled with all 1s."
+  },
+  "440": {
+    "input": "First line: integer Q (number of operations).\nNext Q lines: \"1 word\" (insert), \"2 word\" (search), or \"3 prefix\" (startsWith).",
+    "output": "For each type-2 and type-3 operation, print true or false on a new line."
+  },
+  "441": {
+    "input": "First line: integer Q (number of operations).\nNext Q lines: \"1 word\" (insert), \"2 word\" (count equal), \"3 prefix\" (count prefix), or \"4 word\" (erase).",
+    "output": "For each type-2 and type-3 operation, print the integer count on a new line."
+  },
+  "442": {
+    "input": "First line: integer N (number of strings).\nSecond line: N space-separated lowercase strings.",
+    "output": "Print the longest string whose all prefixes exist in the list (lexicographically smallest on tie), or None."
+  },
+  "443": {
+    "input": "First line: string S.",
+    "output": "Print the number of distinct substrings of S (including the empty substring)."
+  },
+  "444": {
+    "input": "First line: integer Q (number of queries).\nNext Q lines: \"1 a b\" (XOR), \"2 n i\" (check ith bit), \"3 n i\" (set ith bit), or \"4 n i\" (clear ith bit).",
+    "output": "Print the result of each query on a new line."
+  },
+  "445": {
+    "input": "First line: integer N (size of the array).\nSecond line: N space-separated non-negative integers.",
+    "output": "Print the maximum bitwise XOR of any two elements in the array."
+  },
+  "446": {
+    "input": "First line: two integers N (array size) and Q (queries).\nSecond line: N space-separated integers; next Q lines: two integers xi and mi.",
+    "output": "For each query, print max(arr[j] XOR xi) for arr[j] <= mi, or -1 if no such element exists."
+  },
+  "447": {
+    "input": "First line: bracket string S containing '(' and ')'.",
+    "output": "Print the minimum bracket reversals to balance S, or -1 if impossible."
+  },
+  "448": {
+    "input": "First line: integer N (1-indexed term number).",
+    "output": "Print the Nth term of the count-and-say sequence."
+  },
+  "449": {
+    "input": "First line: string S.",
+    "output": "Print the polynomial rolling hash value of S modulo 10^9+7."
+  },
+  "450": {
+    "input": "First line: text string T.\nSecond line: pattern string P.",
+    "output": "Print all 0-indexed starting positions where P occurs in T (space-separated), or -1 if none."
+  },
+  "451": {
+    "input": "First line: text string T.\nSecond line: pattern string P.",
+    "output": "Print all 0-indexed starting positions where P occurs in T using the Z-function, or -1 if none."
+  },
+  "452": {
+    "input": "First line: text string T.\nSecond line: pattern string P.",
+    "output": "Print all 0-indexed starting positions where P occurs in T using KMP, or -1 if none."
+  },
+  "453": {
+    "input": "First line: string S.",
+    "output": "Print the shortest palindrome formed by prepending characters to S."
+  },
+  "454": {
+    "input": "First line: string S.",
+    "output": "Print the longest non-empty proper prefix of S that is also a suffix (or empty line if none)."
+  },
+  "455": {
+    "input": "First line: string S.",
+    "output": "Print the count of palindromic subsequences in S modulo 10^9+7."
+  }
+}

@@ -4,10 +4,10 @@ import java.util.Scanner;
  * Problem {{NUMBER}}: {{TITLE}}
  *
  * Input:
- * Describe the expected input.
+ * {{INPUT}}
  *
  * Output:
- * Describe the expected output.
+ * {{OUTPUT}}
  */
 
 public class {{CLASS_NAME}} {
