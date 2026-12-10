@@ -12,9 +12,12 @@ import java.util.Scanner;
 
 public class {{CLASS_NAME}} {
 
+    void result() {
+
+    }
+
     public static void main(String[] args) {
-
-        // Write your solution here
-
+        {{CLASS_NAME}} o = new {{CLASS_NAME}}();
+        o.result();
     }
 }

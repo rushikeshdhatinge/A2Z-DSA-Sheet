@@ -12,9 +12,40 @@ import java.util.Scanner;
 
 public class P003_IfElseStatements {
 
+void result(int num){
+
+
+  
+        if(num>=90){
+                System.out.println("A");
+
+        } else if (num>=75){
+              System.out.println("B");
+
+        } else if (num>=60){
+                    System.out.println("C");
+
+        }  else if (num>=40){
+                      System.out.println("D");
+
+        }else{
+                      System.out.println("F");
+
+        }        
+      }
+
+
+
+
     public static void main(String[] args) {
-
-        // Write your solution here
-
+            
+      P003_IfElseStatements o = new P003_IfElseStatements();
+      Scanner sc = new Scanner(System.in);
+      System.out.println("Enter your number");
+      int num = sc.nextInt();
+      System.out.println("Your grade is ");
+      o.result(num);
+        
+      
     }
 }
