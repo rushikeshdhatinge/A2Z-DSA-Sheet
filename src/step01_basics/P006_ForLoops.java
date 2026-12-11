@@ -17,13 +17,20 @@ import java.util.Scanner;
  */
 
 public class P006_ForLoops {
-
+ static int K,N;
     void result() {
-
+   for(int i=1;i<=K;i++){
+    System.out.print(" "+N*i);
+   }
     }
 
     public static void main(String[] args) {
         P006_ForLoops o = new P006_ForLoops();
+        Scanner sc = new Scanner(System.in);
+       System.out.println("Enter your number");
+       N = sc.nextInt();
+       System.out.println("How many multiples you want");
+       K = sc.nextInt();
         o.result();
     }
 }
